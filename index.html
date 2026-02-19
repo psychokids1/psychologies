@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>psychokids</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PSYCHOKIDS — Formation en Psychologie du Développement de l'Enfant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="image-header">
+            <img src="https://i.postimg.cc/tCTkcW7R/Black-And-White-Aesthetic-Minimalist-Modern-Simple-Typography-Coconut-Cosmetics-Logo-8.png" alt="Logo PSYCHOKIDS" />
+        </div>
+    </header>
+
+    <!-- MENU -->
+    <nav class="menu">
+        <ul class="menu-list">
+            <li class="menu-item"><a href="#accueil">Accueil</a></li>
+            <li class="menu-item"><a href="#formation">Formation</a></li>
+            <li class="menu-item"><a href="#programme">Programme</a></li>
+            <li class="menu-item"><a href="#pedagogie">Pédagogie</a></li>
+            <li class="menu-item"><a href="#infos">Infos</a></li>
+            <li class="menu-item"><a href="#contact">Contact</a></li>
+            <li class="menu-item"><a href="#faq">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- SECTION 1 : HERO -->
+        <section id="accueil" class="hero-section">
+            <img class="hero-deco hero-deco-tr" src="https://i.postimg.cc/2LYkN388/3.png" alt="" />
+            <img class="hero-deco hero-deco-bl" src="https://i.postimg.cc/2LYkN388/3.png" alt="" />
+            <h2>Introduction à la Psychologie<br>du Développement de l'Enfant</h2>
+            <p class="hero-badge">Formation en ligne &bull; Accès illimité &bull; Certification</p>
+            <p class="hero-accroche">Une formation accessible, rigoureuse et conçue pour tous les professionnels de l'enfance.</p>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/QMpAdZjdFJ0" title="Présentation de la formation PSYCHOKIDS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- SECTION 2 : POURQUOI ? -->
+        <section id="formation" class="problem-section">
+            <h2>Pourquoi cette formation ?</h2>
+            <span class="separateur"></span>
+            <div class="problem-content">
+                <p>Dans un contexte où <strong>la formation à distance</strong> occupe une place croissante, notamment dans les domaines éducatifs et sociaux, cette formation répond à un besoin essentiel de médiation pédagogique.</p>
+                <p>Les professionnels de la petite enfance et les étudiants en formation initiale ont besoin de <strong>comprendre les fondements du développement psychologique de l'enfant</strong> pour mieux accompagner les jeunes dans leur évolution.</p>
+                <p>Cette formation permet de <strong>rendre accessibles des notions théoriques</strong> issues de la psychologie à des publics variés, à travers un support numérique lisible et ergonomique.</p>
+            </div>
+            <div class="cta-container">
+                <a href="#infos" class="btn-cta">Rejoindre la formation</a>
+            </div>
+        </section>
+
+        <!-- SECTION 3 : PROGRAMME -->
+        <section id="programme" class="programme-section">
+            <h2>Le programme</h2>
+            <span class="separateur"></span>
+            <p class="programme-intro">Cliquez sur un module pour en découvrir le contenu</p>
+            <div class="image-container">
+                <img src="https://i.postimg.cc/bvq8fNDj/Sans-titre-(6-x-4-cm)-2.png" alt="Illustration PSYCHOKIDS" />
+            </div>
+            <div class="modules-grille">
+
+                <div class="module-carte" onclick="ouvrirModule(this)">
+                    <div class="module-numero">01</div>
+                    <div class="module-icone"><img src="https://i.postimg.cc/7J4HrbYZ/5.png" alt="Module 1" /></div>
+                    <h3 class="module-titre">Introduction à la psychologie</h3>
+                    <p class="module-sous-titre">Comprendre les fondements pour mieux accompagner</p>
+                    <div class="module-contenu">
+                        <p>Ce module pose les bases essentielles de la psychologie du développement. Il permet de comprendre comment se construisent les comportements, les émotions et les apprentissages tout au long de la vie.</p>
+                        <p>📌 Les grands courants de la psychologie · Notions clés · Étapes du développement humain · Importance du contexte social</p>
+                        <span class="module-duree">⏱ Durée estimée : 3 heures</span>
+                    </div>
+                    <button class="module-btn">Découvrir</button>
+                </div>
+
+                <div class="module-carte" onclick="ouvrirModule(this)">
+                    <div class="module-numero">02</div>
+                    <div class="module-icone"><img src="https://i.postimg.cc/WqVNctb4/6.png" alt="Module 2" /></div>
+                    <h3 class="module-titre">Le développement de l'enfant</h3>
+                    <p class="module-sous-titre">Les étapes clés de la naissance à l'enfance</p>
+                    <div class="module-contenu">
+                        <p>Ce module explore les grandes étapes du développement moteur, cognitif, affectif et social. Il permet d'identifier les besoins fondamentaux selon l'âge et de repérer les variations normales.</p>
+                        <p>📌 Développement moteur et sensoriel · Développement cognitif et langage · Construction de l'autonomie · Repérage des besoins</p>
+                        <span class="module-duree">⏱ Durée estimée : 4 heures</span>
+                    </div>
+                    <button class="module-btn">Découvrir</button>
+                </div>
+
+                <div class="module-carte" onclick="ouvrirModule(this)">
+                    <div class="module-numero">03</div>
+                    <div class="module-icone"><img src="https://i.postimg.cc/n9xFfMcV/7.png" alt="Module 3" /></div>
+                    <h3 class="module-titre">Attachement et relations précoces</h3>
+                    <p class="module-sous-titre">Les premières relations comme socle du développement</p>
+                    <div class="module-contenu">
+                        <p>Ce module aborde la théorie de l'attachement et l'importance des premières relations dans la construction affective. Il met en lumière le rôle des figures d'attachement.</p>
+                        <p>📌 Théorie de l'attachement · Styles d'attachement · Impact des séparations · Posture sécurisante du professionnel</p>
+                        <span class="module-duree">⏱ Durée estimée : 4 heures</span>
+                    </div>
+                    <button class="module-btn">Découvrir</button>
+                </div>
+
+                <div class="module-carte" onclick="ouvrirModule(this)">
+                    <div class="module-numero">04</div>
+                    <div class="module-icone"><img src="https://i.postimg.cc/hQ0SDgfB/8.png" alt="Module 4" /></div>
+                    <h3 class="module-titre">Développement émotionnel</h3>
+                    <p class="module-sous-titre">Comprendre, accueillir et accompagner les émotions</p>
+                    <div class="module-contenu">
+                        <p>Ce module explore la construction des compétences émotionnelles chez l'enfant. Il aide les professionnels à adopter une posture bienveillante favorisant la régulation émotionnelle.</p>
+                        <p>📌 Émotions primaires et secondaires · Régulation émotionnelle · Crises et frustrations · Outils concrets d'accompagnement</p>
+                        <span class="module-duree">⏱ Durée estimée : 3 heures</span>
+                    </div>
+                    <button class="module-btn">Découvrir</button>
+                </div>
+
+                <div class="module-carte" onclick="ouvrirModule(this)">
+                    <div class="module-numero">05</div>
+                    <div class="module-icone"><img src="https://i.postimg.cc/QKqX8sHr/9.png" alt="Module 5" /></div>
+                    <h3 class="module-titre">Interactions et socialisation</h3>
+                    <p class="module-sous-titre">L'enfant dans son milieu de vie</p>
+                    <div class="module-contenu">
+                        <p>Ce module met en évidence l'impact de l'environnement familial, scolaire et social sur le développement. Il permet d'analyser les dynamiques relationnelles entre pairs et adultes.</p>
+                        <p>📌 Socialisation et compétences sociales · Rôle du cadre · Influence culturelle et familiale · Coopération avec les familles</p>
+                        <span class="module-duree">⏱ Durée estimée : 3 heures</span>
+                    </div>
+                    <button class="module-btn">Découvrir</button>
+                </div>
+
+                <div class="module-carte" onclick="ouvrirModule(this)">
+                    <div class="module-numero">06</div>
+                    <div class="module-icone"><img src="https://i.postimg.cc/bSRzy8sP/10.png" alt="Module 6" /></div>
+                    <h3 class="module-titre">Applications professionnelles</h3>
+                    <p class="module-sous-titre">Du terrain à la pratique réflexive</p>
+                    <div class="module-contenu">
+                        <p>Ce module final fait le lien entre apports théoriques et pratique quotidienne. À travers des études de cas et mises en situation, il développe une posture professionnelle réflexive.</p>
+                        <p>📌 Analyse de situations · Méthodologie d'observation · Outils d'évaluation · Adaptation des pratiques</p>
+                        <span class="module-duree">⏱ Durée estimée : 3 heures</span>
+                    </div>
+                    <button class="module-btn">Découvrir</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 4 : PÉDAGOGIE -->
+        <section id="pedagogie" class="pedagogie-section">
+            <h2>Notre approche pédagogique</h2>
+            <span class="separateur"></span>
+            <p class="pedagogie-intro">Une formation conçue pour s'adapter à vos contraintes, votre rythme et votre profil — qu'il soit débutant, en reconversion ou professionnel en poste.</p>
+            <div class="pedagogie-grid">
+                <div class="pedagogie-item">
+                    <div class="pedagogie-icon">📖</div>
+                    <h3>Contenus accessibles</h3>
+                    <p>Apports théoriques clairs, sans jargon inutile, illustrés d'exemples concrets tirés du terrain.</p>
+                </div>
+                <div class="pedagogie-item">
+                    <div class="pedagogie-icon">🎯</div>
+                    <h3>Objectifs clairs</h3>
+                    <p>Chaque module annonce des compétences visées, des ressources ciblées et des mises en situation.</p>
+                </div>
+                <div class="pedagogie-item">
+                    <div class="pedagogie-icon">⏱️</div>
+                    <h3>À votre rythme</h3>
+                    <p>Accès illimité aux contenus, depuis n'importe quel appareil, sans date limite imposée.</p>
+                </div>
+                <div class="pedagogie-item">
+                    <div class="pedagogie-icon">🏅</div>
+                    <h3>Certification</h3>
+                    <p>Une attestation de suivi officielle délivrée à l'issue de la formation, intégrable à votre portfolio.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 : INFOS PRATIQUES -->
+        <section id="infos" class="infos-section">
+            <h2>Informations pratiques</h2>
+            <span class="separateur"></span>
+            <p class="infos-intro">Tout ce que vous devez savoir avant de commencer</p>
+            <div class="infos-grid">
+                <div class="info-carte">
+                    <div class="info-icone">👥</div>
+                    <h3>Public</h3>
+                    <p>Professionnels petite enfance, étudiants, parents, adultes en reconversion professionnelle</p>
+                </div>
+                <div class="info-carte">
+                    <div class="info-icone">✅</div>
+                    <h3>Prérequis</h3>
+                    <p>Aucun diplôme requis. Curiosité, motivation et envie d'apprendre suffisent.</p>
+                </div>
+                <div class="info-carte">
+                    <div class="info-icone">💻</div>
+                    <h3>Format</h3>
+                    <p>100 % en ligne, accessible depuis ordinateur, tablette ou smartphone</p>
+                </div>
+                <div class="info-carte">
+                    <div class="info-icone">⏱️</div>
+                    <h3>Durée</h3>
+                    <p>Environ 20h de contenu, organisées en 6 modules progressifs à suivre à votre rythme</p>
+                </div>
+            </div>
+            <div class="cta-container" id="inscription">
+                <h3 class="cta-titre">Prêt·e à commencer ?</h3>
+                <a href="#contact" class="btn-cta">S'inscrire maintenant</a>
+            </div>
+        </section>
+
+        <!-- SECTION 6 : AVIS CLIENTS -->
+        <section id="avis" class="avis-section">
+            <h2>Ils ont suivi la formation</h2>
+            <span class="separateur"></span>
+            <p class="avis-intro">Découvrez les retours de nos apprenants</p>
+            <div class="avis-grille">
+                <div class="avis-carte">
+                    <div class="avis-etoiles">★★★★★</div>
+                    <p class="avis-texte">« Une formation vraiment accessible et bien structurée. J'ai enfin compris les grandes théories du développement sans me perdre dans le jargon. »</p>
+                    <div class="avis-auteur">
+                        <div class="avis-avatar">M</div>
+                        <div class="avis-identite">
+                            <p class="avis-nom">Marie L.</p>
+                            <p class="avis-metier">Auxiliaire de puériculture</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="avis-carte">
+                    <div class="avis-etoiles">★★★★★</div>
+                    <p class="avis-texte">« Je suis en reconversion et cette formation m'a donné des bases solides. Les modules sont courts et efficaces, parfait pour apprendre à son rythme. »</p>
+                    <div class="avis-auteur">
+                        <div class="avis-avatar">S</div>
+                        <div class="avis-identite">
+                            <p class="avis-nom">Sophie R.</p>
+                            <p class="avis-metier">En reconversion professionnelle</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="avis-carte">
+                    <div class="avis-etoiles">★★★★★</div>
+                    <p class="avis-texte">« En tant qu'étudiante en psychologie, cette formation m'a permis de consolider mes connaissances avec des exemples concrets du terrain. »</p>
+                    <div class="avis-auteur">
+                        <div class="avis-avatar">C</div>
+                        <div class="avis-identite">
+                            <p class="avis-nom">Camille D.</p>
+                            <p class="avis-metier">Étudiante en psychologie</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="avis-carte">
+                    <div class="avis-etoiles">★★★★☆</div>
+                    <p class="avis-texte">« Très bonne formation. Le module sur l'attachement m'a particulièrement aidée dans mon travail quotidien avec les enfants. »</p>
+                    <div class="avis-auteur">
+                        <div class="avis-avatar">N</div>
+                        <div class="avis-identite">
+                            <p class="avis-nom">Nathalie B.</p>
+                            <p class="avis-metier">Éducatrice de jeunes enfants</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7 : FORMULAIRE DE CONTACT -->
+        <section id="contact" class="contact-section">
+            <h2>Nous contacter</h2>
+            <span class="separateur"></span>
+            <p class="contact-intro">Une question sur la formation ? Écrivez-nous, nous vous répondons sous 48h.</p>
+            <div class="contact-bloc">
+                <div class="contact-infos">
+                    <p class="contact-infos-titre">Pourquoi nous écrire ?</p>
+                    <ul class="contact-liste">
+                        <li>✉️ &nbsp; En savoir plus sur le contenu de la formation</li>
+                        <li>🎓 &nbsp; Valider votre profil avec nos équipes</li>
+                        <li>💳 &nbsp; Renseignements sur le tarif et les modalités</li>
+                        <li>🤝 &nbsp; Partenariat ou collaboration professionnelle</li>
+                    </ul>
+                </div>
+                <div class="contact-formulaire">
+                    <div class="champ">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" />
+                    </div>
+                    <div class="champ">
+                        <label for="email">Adresse e-mail</label>
+                        <input type="email" id="email" name="email" placeholder="votre@email.com" />
+                    </div>
+                    <div class="champ">
+                        <label for="sujet">Sujet</label>
+                        <select id="sujet" name="sujet">
+                            <option value="">Choisissez un sujet</option>
+                            <option value="info">Informations sur la formation</option>
+                            <option value="tarif">Tarif et inscription</option>
+                            <option value="partenariat">Partenariat</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="champ">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Votre message..."></textarea>
+                    </div>
+                    <button class="contact-btn" onclick="envoyerMessage()">Envoyer le message</button>
+                    <p class="contact-confirmation" id="confirmation"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8 : FAQ -->
+        <section id="faq" class="faq-section">
+            <h2>Questions fréquentes</h2>
+            <span class="separateur"></span>
+            <p class="faq-intro">Vous avez des questions ? Nous avons les réponses.</p>
+            <div class="faq-bloc">
+                <div class="faq-liste">
+                    <div class="faq-item" onclick="ouvrirFaq(this)">
+                        <div class="faq-question">
+                            <span>Cette formation est-elle faite pour moi ?</span>
+                            <span class="faq-fleche">▼</span>
+                        </div>
+                        <div class="faq-reponse">
+                            <p>Oui ! Cette formation s'adresse à toute personne souhaitant comprendre le développement de l'enfant : professionnels de la petite enfance, étudiants, parents ou adultes en reconversion. Aucun prérequis universitaire n'est exigé.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" onclick="ouvrirFaq(this)">
+                        <div class="faq-question">
+                            <span>Comment accède-t-on aux contenus ?</span>
+                            <span class="faq-fleche">▼</span>
+                        </div>
+                        <div class="faq-reponse">
+                            <p>Après votre inscription, vous recevez un accès illimité à l'ensemble des modules. Vous pouvez les suivre à votre rythme, depuis n'importe quel appareil (ordinateur, tablette, smartphone).</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" onclick="ouvrirFaq(this)">
+                        <div class="faq-question">
+                            <span>Obtient-on une certification à la fin ?</span>
+                            <span class="faq-fleche">▼</span>
+                        </div>
+                        <div class="faq-reponse">
+                            <p>À l'issue de la formation, une attestation de suivi vous est délivrée. Elle atteste de votre parcours et peut être intégrée à votre portfolio professionnel.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" onclick="ouvrirFaq(this)">
+                        <div class="faq-question">
+                            <span>Combien de temps dure la formation ?</span>
+                            <span class="faq-fleche">▼</span>
+                        </div>
+                        <div class="faq-reponse">
+                            <p>La formation représente environ 20 heures de contenu réparties en 6 modules progressifs. Vous avancez à votre rythme, sans date limite imposée.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item" onclick="ouvrirFaq(this)">
+                        <div class="faq-question">
+                            <span>Les contenus sont-ils mis à jour ?</span>
+                            <span class="faq-fleche">▼</span>
+                        </div>
+                        <div class="faq-reponse">
+                            <p>Oui, les modules sont régulièrement mis à jour pour intégrer les dernières avancées en psychologie du développement. Votre accès inclut toutes les mises à jour futures.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-image">
+                    <img src="https://i.postimg.cc/ZqrXqp8b/Espace-de-travail-minimaliste-Creez-dans-le-calme-et-la-clarte.jpg" alt="Espace de travail calme et inspirant" />
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-logo">
+            <img src="https://i.postimg.cc/JhXts762/Black-And-White-Aesthetic-Minimalist-Modern-Simple-Typography-Coconut-Cosmetics-Logo-7.png" alt="Logo PSYCHOKIDS" />
+        </div>
+        <p class="footer-slogan">Comprendre l'enfant pour mieux l'accompagner</p>
+        <nav class="footer-menu">
+            <a href="#accueil">Accueil</a>
+            <a href="#formation">Formation</a>
+            <a href="#programme">Programme</a>
+            <a href="#pedagogie">Pédagogie</a>
+            <a href="#infos">Infos</a>
+            <a href="#contact">Contact</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <p class="footer-copy">© 2025 PSYCHOKIDS — Formation en ligne | Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

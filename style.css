@@ -1,0 +1,1061 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    background: #FDFBF7;
+    padding: 0;
+    margin: 0;
+}
+h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 2.2rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.3rem;
+}
+h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+.separateur {
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: #D97B4F;
+    margin: 1rem auto 2.5rem;
+}
+main {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+/* --- HEADER --- */
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #EAE4DC;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.image-header img {
+    max-width: 170px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 0.6rem 0;
+}
+
+/* --- MENU --- */
+.menu {
+    background-color: #fff;
+    padding: 0.6rem;
+    border-bottom: 1px solid #EAE4DC;
+}
+.menu-list {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding: 0;
+    margin: 0;
+}
+.menu-item a {
+    text-decoration: none;
+    color: #2C3E2D;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 0.78rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+.menu-item a:hover { color: #D97B4F; }
+
+/* --- SECTION 1 : HERO --- */
+.hero-section {
+    background-color: #E8F0E4;
+    color: #2C3E2D;
+    text-align: center;
+    padding: 2.5rem 2rem 2rem;
+    position: relative;
+    overflow: hidden;
+}
+.hero-deco {
+    position: absolute;
+    width: 280px;
+    opacity: 0.18;
+    pointer-events: none;
+}
+.hero-deco-tr {
+    top: -20px;
+    right: -20px;
+    transform: rotate(15deg);
+}
+.hero-deco-bl {
+    bottom: -20px;
+    left: -20px;
+    transform: rotate(-165deg);
+}
+.hero-section h2 {
+    font-size: 2.6rem;
+    line-height: 1.25;
+    color: #2C3E2D;
+    max-width: 100%;
+    margin: 0 auto 1.5rem;
+}
+.hero-badge {
+    background-color: #fff;
+    color: #D97B4F;
+    border: 1px solid #D97B4F;
+    display: inline-block;
+    padding: 0.6rem 2rem;
+    border-radius: 50px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+}
+.hero-accroche {
+    font-size: 1rem;
+    color: #5A6E5A;
+    max-width: 800px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.8;
+    font-style: italic;
+}
+.video-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    padding-bottom: 25.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+.video-container iframe {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border: none;
+}
+.image-container {
+    max-width: 900px;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+.image-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+/* --- BOUTON CTA --- */
+.cta-container {
+    text-align: center;
+    margin-top: 3rem;
+}
+.btn-cta {
+    display: inline-block;
+    background-color: #D97B4F;
+    color: #fff;
+    padding: 1rem 3.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 0.82rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    box-shadow: 0 4px 20px rgba(217, 123, 79, 0.3);
+    transition: all 0.3s;
+}
+.btn-cta:hover {
+    background-color: #C26A3E;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(217, 123, 79, 0.45);
+}
+.btn-cta:active { transform: translateY(-1px); }
+
+/* --- SECTION 2 : FORMATION --- */
+.problem-section {
+    background-color: #ffffff;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+.problem-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+.problem-content p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+.problem-content strong {
+    color: #2C3E2D;
+    font-weight: 600;
+}
+
+/* --- SECTION 3 : MODULES --- */
+.programme-section {
+    background-color: #FDFBF7;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+.programme-intro {
+    color: #999;
+    font-size: 0.9rem;
+    margin-top: -1.5rem;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+    letter-spacing: 0.05em;
+}
+.modules-grille {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.8rem;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.module-carte {
+    background-color: #ffffff;
+    border: 1px solid #E0D8CC;
+    border-radius: 16px;
+    padding: 2.5rem 2.2rem;
+    width: 380px;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+    text-align: left;
+}
+.module-carte:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+.module-numero {
+    position: absolute;
+    top: -8px;
+    right: 14px;
+    font-family: "Playfair Display", serif;
+    font-size: 5rem;
+    font-weight: 700;
+    color: #D97B4F;
+    opacity: 0.1;
+    line-height: 1;
+}
+.module-icone {
+    margin-bottom: 1rem;
+    display: block;
+}
+.module-icone img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    display: block;
+}
+.module-titre {
+    font-family: "Playfair Display", serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    font-style: normal;
+    color: #2C3E2D;
+    margin: 0 0 0.4rem;
+    line-height: 1.3;
+}
+.module-sous-titre {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.72rem;
+    font-weight: 400;
+    color: #D97B4F;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    margin-bottom: 1.2rem;
+    display: block;
+}
+.module-contenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    border-top: 1px solid #EAE4DC;
+}
+.module-carte.active .module-contenu { max-height: 400px; }
+.module-contenu p {
+    font-size: 0.92rem;
+    color: #666;
+    line-height: 1.75;
+    margin: 1rem 0 0.8rem;
+}
+.module-duree {
+    display: inline-block;
+    background-color: #E8F0E4;
+    color: #2C3E2D;
+    padding: 0.35rem 1rem;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+    letter-spacing: 0.05em;
+}
+.module-btn {
+    display: block;
+    width: 100%;
+    background-color: #2C3E2D;
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 0.78rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 1.2rem;
+    transition: background-color 0.3s;
+}
+.module-btn:hover { background-color: #D97B4F; }
+
+/* --- SECTION 4 : PÉDAGOGIE --- */
+.pedagogie-section {
+    background-color: #FAF3EE;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+.pedagogie-section h2 { color: #2C3E2D; }
+.pedagogie-intro {
+    max-width: 750px;
+    margin: 0 auto 3rem;
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.85;
+    font-style: italic;
+}
+.pedagogie-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.pedagogie-item {
+    flex: 1;
+    max-width: 260px;
+    padding: 2.2rem 1.8rem;
+    border-radius: 16px;
+    text-align: center;
+    transition: transform 0.3s;
+    background-color: #fff;
+}
+.pedagogie-item:hover { transform: translateY(-6px); }
+.pedagogie-icon {
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+.pedagogie-item h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1rem;
+    font-weight: 700;
+    font-style: normal;
+    color: #2C3E2D;
+    margin: 0 0 0.5rem;
+}
+.pedagogie-item p {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 0;
+    line-height: 1.65;
+}
+
+/* --- SECTION 5 : INFOS --- */
+.infos-section {
+    background-color: #E8F0E4;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+.infos-section h2 { color: #2C3E2D; }
+.infos-intro {
+    color: #5A6E5A;
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 3rem;
+    letter-spacing: 0.05em;
+}
+.infos-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto 4rem;
+}
+.info-carte {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 2.2rem 1.8rem;
+    flex: 1;
+    max-width: 260px;
+    text-align: center;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+.info-carte:hover { transform: translateY(-6px); }
+.info-icone {
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+.info-carte h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 1rem;
+    font-weight: 700;
+    font-style: normal;
+    color: #2C3E2D;
+    margin: 0 0 0.5rem;
+}
+.info-carte p {
+    font-size: 0.85rem;
+    color: #555;
+    margin: 0;
+    line-height: 1.65;
+}
+.cta-titre {
+    font-family: "Playfair Display", serif;
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 700;
+    color: #2C3E2D;
+    margin-bottom: 1.5rem;
+}
+
+/* --- SECTION 6 : AVIS CLIENTS --- */
+.avis-section {
+    background-color: #ffffff;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+.avis-section h2 { color: #2C3E2D; }
+.avis-intro {
+    color: #999;
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 3rem;
+    letter-spacing: 0.05em;
+}
+.avis-grille {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 1.5rem;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+.avis-carte {
+    background-color: #FDFBF7;
+    border: 1px solid #E0D8CC;
+    border-radius: 16px;
+    padding: 2rem 1.8rem;
+    flex: 1;
+    max-width: 310px;
+    text-align: left;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+.avis-carte:hover { transform: translateY(-6px); }
+.avis-etoiles {
+    color: #D97B4F;
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+}
+.avis-texte {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.75;
+    margin: 0 0 1.5rem;
+}
+.avis-auteur {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+.avis-avatar {
+    background-color: #2C3E2D;
+    color: #fff;
+    font-family: "Playfair Display", serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+.avis-nom {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #2C3E2D;
+    margin: 0 0 0.2rem;
+}
+.avis-metier {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.75rem;
+    color: #999;
+    margin: 0;
+    font-style: italic;
+}
+
+/* --- SECTION 7 : CONTACT --- */
+.contact-section {
+    background-color: #FDFBF7;
+    padding: 2.5rem 2rem;
+    text-align: center;
+}
+.contact-section h2 { color: #2C3E2D; }
+.contact-intro {
+    color: #999;
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 3rem;
+    letter-spacing: 0.05em;
+}
+.contact-bloc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+.contact-infos {
+    background-color: #E8F0E4;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    width: 300px;
+}
+.contact-infos-titre {
+    font-family: "Playfair Display", serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2C3E2D;
+    margin: 0 0 1.5rem;
+}
+.contact-liste {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+.contact-liste li {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1.2rem;
+}
+.contact-formulaire {
+    background-color: #ffffff;
+    border: 1px solid #E0D8CC;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    width: 480px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.05);
+}
+.champ { margin-bottom: 1.2rem; }
+.champ label {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #2C3E2D;
+    margin-bottom: 0.4rem;
+}
+.champ input,
+.champ select,
+.champ textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #E0D8CC;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.9rem;
+    color: #333;
+    background-color: #FDFBF7;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+    outline: none;
+    border-color: #D97B4F;
+}
+.champ textarea { resize: vertical; }
+.contact-btn {
+    display: block;
+    width: 100%;
+    background-color: #2C3E2D;
+    color: #ffffff;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 0.82rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    transition: background-color 0.3s;
+}
+.contact-btn:hover { background-color: #D97B4F; }
+.contact-confirmation {
+    text-align: center;
+    font-size: 0.88rem;
+    color: #2C3E2D;
+    font-style: italic;
+    margin-top: 1rem;
+    min-height: 1.2rem;
+}
+
+/* --- SECTION 8 : FAQ --- */
+.faq-section {
+    background-color: #ffffff;
+    padding: 2.5rem 2rem 5rem;
+    text-align: center;
+}
+.faq-section h2 { color: #2C3E2D; }
+.faq-intro {
+    color: #999;
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 3rem;
+    letter-spacing: 0.05em;
+}
+.faq-bloc {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.faq-liste {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+}
+.faq-image {
+    width: 400px;
+    flex-shrink: 0;
+    margin-left: 4rem;
+}
+.faq-image img {
+    width: 100%;
+    height: 365px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.faq-item {
+    background-color: #FDFBF7;
+    border: 1px solid #E0D8CC;
+    border-radius: 12px;
+    margin-bottom: 0.8rem;
+    cursor: pointer;
+    transition: box-shadow 0.3s;
+    overflow: hidden;
+}
+.faq-item:hover { box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07); }
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 1.5rem;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 1rem;
+    color: #2C3E2D;
+}
+.faq-fleche {
+    font-size: 0.8rem;
+    font-style: normal;
+    color: #D97B4F;
+    transition: transform 0.3s;
+    flex-shrink: 0;
+    margin-left: 1rem;
+}
+.faq-item.active .faq-fleche { transform: rotate(180deg); }
+.faq-reponse {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    border-top: 1px solid #EAE4DC;
+}
+.faq-item.active .faq-reponse { max-height: 200px; }
+.faq-reponse p {
+    padding: 1.2rem 1.5rem;
+    font-size: 0.92rem;
+    color: #555;
+    line-height: 1.75;
+    margin: 0;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #2C3E2D;
+    color: #fff;
+    text-align: center;
+    padding: 3.5rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+.footer-logo img {
+    max-width: 90px;
+    height: auto;
+    display: block;
+    margin: 0 auto 1.2rem;
+    opacity: 0.7;
+    filter: brightness(0) invert(1);
+}
+.footer-slogan {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 2rem;
+}
+.footer-menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.footer-menu a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    transition: color 0.3s;
+}
+.footer-menu a:hover { color: #D97B4F; }
+.footer-copy {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.3);
+    margin: 0;
+    letter-spacing: 0.05em;
+}
+
+/* ============================================
+   RESPONSIVE — TABLETTE (max 1024px)
+   ============================================ */
+@media (max-width: 1024px) {
+
+  .menu-list { gap: 1.5rem; }
+
+  .hero-section h2 { font-size: 2rem; }
+  .video-container { padding-bottom: 40%; }
+
+  .modules-grille { max-width: 100%; }
+  .module-carte { width: calc(50% - 1rem); }
+
+  .pedagogie-grid {
+    flex-wrap: wrap;
+    gap: 1.2rem;
+  }
+  .pedagogie-item { width: calc(50% - 1rem); max-width: none; flex: none; }
+
+  .infos-grid {
+    flex-wrap: wrap;
+    gap: 1.2rem;
+  }
+  .info-carte { width: calc(50% - 1rem); max-width: none; flex: none; }
+
+  .avis-grille {
+    flex-wrap: wrap;
+    gap: 1.2rem;
+  }
+  .avis-carte { width: calc(50% - 1rem); max-width: none; flex: none; }
+
+  .contact-bloc { gap: 2rem; }
+  .contact-infos { width: 100%; max-width: 500px; }
+  .contact-formulaire { width: 100%; max-width: 600px; }
+
+  .faq-bloc { flex-direction: column; gap: 2rem; }
+  .faq-image { width: 100%; margin-left: 0; }
+  .faq-image img { height: 250px; }
+}
+
+/* ============================================
+   RESPONSIVE — MOBILE (max 768px)
+   ============================================ */
+@media (max-width: 768px) {
+
+  /* --- Menu hamburger style scroll horizontal --- */
+  .menu {
+    padding: 0.4rem 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .menu::-webkit-scrollbar { display: none; }
+  .menu-list {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 0;
+    padding: 0 1rem;
+    width: max-content;
+    min-width: 100%;
+  }
+  .menu-item a {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    padding: 0.5rem 0.9rem;
+    display: block;
+    white-space: nowrap;
+  }
+
+  /* --- Sections padding --- */
+  .hero-section,
+  .problem-section,
+  .programme-section,
+  .pedagogie-section,
+  .infos-section,
+  .avis-section,
+  .contact-section { padding: 2.2rem 1rem; }
+  .faq-section { padding: 2.2rem 1rem 3rem; }
+
+  /* --- Titres --- */
+  h2 { font-size: 1.6rem; }
+  .separateur { margin: 0.8rem auto 2rem; }
+
+  /* --- Hero --- */
+  .hero-section h2 {
+    font-size: 1.55rem;
+    line-height: 1.3;
+    margin-bottom: 1rem;
+  }
+  .hero-deco { width: 100px; }
+  .hero-badge {
+    font-size: 0.6rem;
+    padding: 0.5rem 1rem;
+    letter-spacing: 0.12em;
+  }
+  .hero-accroche {
+    font-size: 0.88rem;
+    margin-bottom: 1.8rem;
+  }
+  .video-container {
+    padding-bottom: 56.25%;
+    margin-bottom: 1rem;
+  }
+  .image-container { padding: 0; }
+
+  /* --- Bouton CTA --- */
+  .btn-cta {
+    padding: 0.9rem 2.2rem;
+    font-size: 0.78rem;
+  }
+
+  /* --- Modules --- */
+  .modules-grille {
+    gap: 1rem;
+    padding: 0 0.2rem;
+  }
+  .module-carte {
+    width: 100%;
+    max-width: 100%;
+    padding: 1.8rem 1.4rem;
+  }
+  .module-numero { font-size: 4rem; }
+  .module-icone img { width: 52px; height: 52px; }
+  .module-titre { font-size: 1.05rem; }
+
+  /* --- Pédagogie --- */
+  .pedagogie-grid {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .pedagogie-item {
+    width: 100%;
+    max-width: 100%;
+    padding: 1.6rem 1.4rem;
+  }
+
+  /* --- Infos pratiques --- */
+  .infos-grid {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .info-carte {
+    width: 100%;
+    max-width: 100%;
+    padding: 1.6rem 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    text-align: left;
+  }
+  .info-icone { font-size: 2rem; margin-bottom: 0; flex-shrink: 0; }
+
+  /* --- Avis clients --- */
+  .avis-grille {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .avis-carte {
+    width: 100%;
+    max-width: 100%;
+    padding: 1.5rem 1.2rem;
+  }
+  .avis-texte { font-size: 0.9rem; }
+
+  /* --- Contact --- */
+  .contact-bloc {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.2rem;
+  }
+  .contact-infos {
+    width: 100%;
+    padding: 1.6rem 1.4rem;
+  }
+  .contact-formulaire {
+    width: 100%;
+    padding: 1.6rem 1.4rem;
+  }
+  .champ input,
+  .champ select,
+  .champ textarea {
+    font-size: 16px; /* évite le zoom auto sur iOS */
+    padding: 0.7rem 0.9rem;
+  }
+
+  /* --- FAQ --- */
+  .faq-bloc {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .faq-image {
+    width: 100%;
+    margin-left: 0;
+    order: -1; /* image au-dessus sur mobile */
+  }
+  .faq-image img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+  }
+  .faq-question { font-size: 0.92rem; padding: 1rem 1.2rem; }
+  .faq-reponse p { font-size: 0.88rem; padding: 1rem 1.2rem; }
+
+  /* --- Footer --- */
+  .footer { padding: 2.5rem 1rem; }
+  .footer-menu {
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+    justify-content: center;
+  }
+  .footer-menu a { font-size: 0.68rem; }
+  .footer-slogan { font-size: 0.92rem; }
+
+  /* --- CTA section infos --- */
+  .cta-titre { font-size: 1.4rem; }
+}
+
+/* ============================================
+   RESPONSIVE — PETIT MOBILE (max 480px)
+   ============================================ */
+@media (max-width: 480px) {
+
+  /* --- Sections padding --- */
+  .hero-section,
+  .problem-section,
+  .programme-section,
+  .pedagogie-section,
+  .infos-section,
+  .avis-section,
+  .contact-section { padding: 1.8rem 0.9rem; }
+  .faq-section { padding: 1.8rem 0.9rem 2.5rem; }
+
+  /* --- Titres --- */
+  h2 { font-size: 1.4rem; }
+  .hero-section h2 { font-size: 1.3rem; }
+  .hero-deco { width: 75px; opacity: 0.13; }
+  .hero-badge {
+    font-size: 0.56rem;
+    padding: 0.45rem 0.9rem;
+    letter-spacing: 0.1em;
+  }
+  .hero-accroche { font-size: 0.82rem; }
+
+  /* --- Menu --- */
+  .menu-item a { font-size: 0.63rem; padding: 0.45rem 0.75rem; }
+
+  /* --- Bouton --- */
+  .btn-cta { padding: 0.8rem 1.8rem; font-size: 0.72rem; }
+
+  /* --- Modules --- */
+  .module-carte { padding: 1.5rem 1.1rem; }
+  .module-numero { font-size: 3.2rem; }
+  .module-icone img { width: 44px; height: 44px; }
+  .module-titre { font-size: 1rem; }
+  .module-sous-titre { font-size: 0.66rem; }
+  .module-btn { font-size: 0.72rem; padding: 0.65rem; }
+
+  /* --- Pédagogie --- */
+  .pedagogie-item { padding: 1.4rem 1.1rem; }
+  .pedagogie-icon { font-size: 2rem; }
+
+  /* --- Infos --- */
+  .info-carte { padding: 1.2rem 1.1rem; }
+  .info-icone { font-size: 1.8rem; }
+  .info-carte h3 { font-size: 0.92rem; }
+  .info-carte p { font-size: 0.8rem; }
+
+  /* --- Avis --- */
+  .avis-carte { padding: 1.2rem 1rem; }
+  .avis-texte { font-size: 0.85rem; }
+  .avis-nom { font-size: 0.8rem; }
+  .avis-metier { font-size: 0.7rem; }
+
+  /* --- Contact --- */
+  .contact-infos { padding: 1.3rem 1.1rem; }
+  .contact-formulaire { padding: 1.3rem 1rem; }
+  .contact-liste li { font-size: 0.82rem; }
+
+  /* --- FAQ --- */
+  .faq-image img { height: 150px; }
+  .faq-question { font-size: 0.88rem; padding: 0.9rem 1rem; }
+
+  /* --- Footer --- */
+  .footer-logo img { max-width: 70px; }
+  .footer-slogan { font-size: 0.82rem; }
+  .footer-menu a { font-size: 0.62rem; }
+  .footer-copy { font-size: 0.65rem; }
+}
